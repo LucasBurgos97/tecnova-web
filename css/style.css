@@ -37,3 +37,18 @@ button {
   padding: 0.5rem;
   border: none;
 }
+
+#equipo {
+  background: #f4f4f4;
+  padding: 2rem;
+}
+
+#equipo ul {
+  list-style: none;
+  padding: 0;
+}
+
+#equipo li {
+  margin: 0.5rem 0;
+  font-weight: bold;
+}
